@@ -7,4 +7,4 @@
 
 # Setting up nRF52 board for Garmin App
 
-To set up the nRF52 to work with the CIQ Simulator, please follow the instructions in detailed [this article](https://developer.garmin.com/connect-iq/core-topics/bluetooth-low-energy/) Garmin provides. 
+## To set up the nRF52 to work with the CIQ Simulator, please follow the instructions in detailed this article: [](https://developer.garmin.com/connect-iq/core-topics/bluetooth-low-energy/) Garmin provides. 
