@@ -41,22 +41,15 @@
         
 
 # Making Changes
-
 *   dev is the default plan, all feature branches should be created from dev.
-    
 *   Development process:
-    
     *   Request to merge feature branch into dev branch
-        
     *   Maintainers merge dev branch into stg branch for testing
-        
     *   Merge stg branch into main branch for deploying
         
 
 #### Before making changes
-
 *   Pull first to make sure dev is up to date! `git pull`
-    
 *   From dev: Create new branch `git checkout -b <new-branch-name>`
     
 
