@@ -1,18 +1,3 @@
-# Developer's Getting Started Guide
-
-*   [Environment Set-up](#environment-set-up)
-    *   [Set up the project in Visual Studio Code](#set-up-the-project-in-visual-studio-code)
-    *   [Download and install the Garmin Connect IQ SDK](#download-and-install-the-garmin-connect-iq-sdk)
-    *   [Setup the simulator](#setup-the-simulator)
-        *   [Flash the board](#flash-the-board)
-        *   [Add USB COM-port to simulator](#add-usb-com-port-to-simulator)
-*   [Making Changes](#making-changes)
-    *   [Before making changes](#before-making-changes)
-    *   [When ready to push changes](#when-ready-to-push-changes)
-    *   [When ready to merge](#when-ready-to-merge)
-    *   [Testing Changes](#testing-changes)
-*   [Troubleshooting](#troubleshooting)
-
 # Environment Set-up
 
 ## Set up the project in [Visual Studio Code](https://code.visualstudio.com/)
