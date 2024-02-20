@@ -5,4 +5,4 @@
 <img width="384" alt="Untitled-1" src="https://github.com/Garmin-Race-Walking-App-Developers/Garmin-Race-Walking-App/assets/94511816/62969927-e7a8-4acd-b221-a8bcc714ee8b">
 
 **Why:** The RWECS devices are on low-power or you have not set the COM port inside the simulator so it is not using the nRF52 board to search.
-**Solution:** Same solution for [this issue]()
+**Solution:** Same solution for [this issue](https://github.com/Garmin-Race-Walking-App-Developers/Garmin-Race-Walking-App/wiki/Unable-to-connect-to-simulator)
